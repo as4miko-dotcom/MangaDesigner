@@ -34,6 +34,8 @@
 
 `src/index.html` を直したら `python build.py` を実行します。
 
-## 書体のライセンス
+## ライセンス
 
-同梱の書体は SIL Open Font License 1.1 です。全文は `licenses/` にあります。
+コードは MIT License です（`LICENSE`）。
+
+同梱の書体（`fonts/` と、`manga-shiage.html` に埋め込まれたもの）は SIL Open Font License 1.1 です。全文は `licenses/` にあります。
